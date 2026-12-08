@@ -9,7 +9,7 @@ class ModeManager:
         self.current_mode_id = mode_id
         self.mode_config = GAME_MODES[mode_id]
         print(f"Активирован режим: {self.mode_config['name']}")
-        print(f"   Параметры: {self.mode_config['drops']} ☀️{self.mode_config['suns']} {self.mode_config['apples']}")
+        print(f"Параметры: {self.mode_config['drops']} ☀{self.mode_config['suns']} {self.mode_config['apples']}")
 
     def get_spawn_limits(self):
         """Возвращает лимиты объектов для текущего режима"""
