@@ -9,6 +9,7 @@ from src.config import GAME_MODES, COLORS_LIGHT, COLORS_DARK
 from src.achievements import AchievementSystem
 from src.game_logic import GameSession
 from src.economy_system import EconomySystem 
+from src.mode_manager import ModeManager
 
 def main():
     print("Запуск 'Дождевой червячок'...")
@@ -26,7 +27,7 @@ def main():
     # 3. Проверка конфигурации режимов
     print(f"Доступно режимов: {len(GAME_MODES)}")
     for mode_id, params in GAME_MODES.items():
-        print(f"   - {params['name']}: {params['drops']} ☀️{params['suns']} {params['apples']}")
+        print(f"   - {params['name']}: {params['drops']} {params['suns']} {params['apples']}")
 
     print("\nБэкенд-модули загружены успешно!")
     print("="*40)
@@ -69,6 +70,21 @@ def main():
     print(f"\nИтог теста 2: Баланс={dm.get_coins()}, Активный скин={dm.data.get('active_skin')}")
     print("="*40)
     print("\n Ожидание интеграции с Pygame UI...")
+    print("\n" + "="*40)
+print("ТЕСТ 3: РЕЖИМЫ СЛОЖНОСТИ")
+print("="*40)
+
+mm = ModeManager("desert")
+limits = mm.get_spawn_limits()
+print(f"Лимиты для Пустыни: {limits}")
+
+mm.switch_mode("garden")
+limits = mm.get_spawn_limits()
+print(f"Лимиты для Садика: {limits}")
+
+print(f"Все режимы: {mm.get_all_modes()}")
+
+
 
 if __name__ == "__main__":
     main()
