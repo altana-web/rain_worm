@@ -1,0 +1,25 @@
+{
+  "high_score": 0,
+  "coins": 5,
+  "owned_skins": [
+    "default",
+    "pink"
+  ],
+  "active_skin": "pink",
+  "theme": "light",
+  "lives": 3,
+  "achievements": {
+    "apple_gourmet": {
+      "progress": 0,
+      "target": 100,
+      "unlocked": false
+    },
+    "first_buyer": {
+      "unlocked": false
+    },
+    "traveler": {
+      "modes_played": [],
+      "total_modes": 4
+    }
+  }
+}
