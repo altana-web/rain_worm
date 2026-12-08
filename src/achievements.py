@@ -42,7 +42,7 @@ class AchievementSystem:
         """Разблокирует достижение и сохраняет"""
         self.achievements[ach_id]["unlocked"] = True
         self.dm.save_game()  # Автосохранение при разблокировке
-        print(f"🏆 Достижение разблокировано: {self.achievements[ach_id]['name']}!")
+        print(f"Достижение разблокировано: {self.achievements[ach_id]['name']}!")
 
     def get_all(self):
         """Возвращает все достижения для отображения в UI"""
