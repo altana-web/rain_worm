@@ -1,6 +1,6 @@
 {
   "high_score": 0,
-  "coins": 20,
+  "coins": 45,
   "owned_skins": [
     "default",
     "pink"
@@ -10,7 +10,7 @@
   "lives": 3,
   "achievements": {
     "apple_gourmet": {
-      "progress": 0,
+      "progress": 2,
       "target": 100,
       "unlocked": false
     },

@@ -35,13 +35,14 @@ def main():
     # ТЕСТ 1: ИГРОВАЯ ЛОГИКА (ЖИЗНИ) 
     print("ТЕСТ 1: СИСТЕМА ЖИЗНЕЙ (Режим: Пустыня)")
     print("="*40)
-    
-    session = GameSession(mode_id="desert") 
+
+    session = GameSession(mode_id="garden", data_manager=dm)
     session.simulate_apple_eaten()      
     session.simulate_sun_collision()    
     session.simulate_sun_collision()    
     session.simulate_apple_eaten()      
     session.simulate_sun_collision()    
+  
     
     status = session.get_status()
     print(f"\nИтог теста 1: Жизни={status['lives']}, Счет={status['score']}, Конец игры={status['is_game_over']}")
